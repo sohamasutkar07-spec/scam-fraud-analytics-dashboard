@@ -13,6 +13,17 @@ Use only statements you can demonstrate from your Power BI file.
 
 **Important:** The source dataset provenance and full model logic are not documented in the screenshots alone. Verify the KPI definitions and any DAX / Power Query techniques in the PBIX before listing those as skills.
 
+## Current resume entry (December 2026)
+
+This is the version used on the resume now. The numbers were rechecked against `data/scam_facts.csv` (10,000 rows, all synthetic).
+
+**Betting & Gaming App Scam Analysis Dashboard** | *Python, Power BI, DAX, Tableau*
+
+- Cleaned 10,000 complaint records in Python and built a 4-page Power BI report covering ₹8.68 billion in losses from 12 apps.
+- Wrote DAX measures (Total Loss, Avg Loss per Case, Recovery Rate) showing users aged 18-24 lost ₹3.18 billion and Android made up ~56% of cases; mapped losses and recovery by state and recommended focusing recovery work on Odisha, Assam and Andhra Pradesh.
+- Added drill-through, slicers and bookmarks so users can open any single complaint and compare 5 reporting channels.
+- Rebuilt the financial-loss overview in Tableau Public, mapping the DAX measures to calculated fields; its KPIs match Power BI exactly. Live: https://public.tableau.com/app/profile/soham.asutkar/viz/BettingandGamingAppScamAnalysis-FinancialLossOverview/Financial-LossOverview
+
 ## Interview talking points
 
 **What business problem does it explore?**  
