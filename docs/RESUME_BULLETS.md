@@ -4,12 +4,11 @@ Use only statements you can demonstrate from your Power BI file.
 
 ## Project entry
 
-**Scam & Fraud Analytics Dashboard | Power BI, Tableau**
+**Scam & Fraud Analytics Dashboard | Power BI**
 
 - Built a multi-page Power BI dashboard to explore 10,000 recorded cases across 12 apps, with headline metrics for total amount lost (approximately ₹8.68bn) and average loss per case (approximately ₹867.89K), as shown in the report.
 - Created interactive report views for scam-type losses, app-level case and loss comparisons, year/quarter trends, age-group and platform analysis, state-level loss patterns, complaint sources, and recovery outcomes.
 - Added slicers for reporting year/quarter, app category/name, user state, age group, gender, platform type, complaint source, outcome status, and ban status to support filtered investigation.
-- Rebuilt the overview page in Tableau Public ([live](https://public.tableau.com/app/profile/soham.asutkar/viz/BettingandGamingAppScamAnalysis-FinancialLossOverview/Financial-LossOverview)) from data extracted out of the PBIX, translating the DAX measures into Tableau calculated fields and matching every KPI (₹8.68bn, 10,000 cases, 12 apps).
 - Presented detailed app and case tables alongside trend, bar, donut, and map visuals to help users explore how reported cases and losses vary across dimensions.
 
 **Important:** The source dataset provenance and full model logic are not documented in the screenshots alone. Verify the KPI definitions and any DAX / Power Query techniques in the PBIX before listing those as skills.
