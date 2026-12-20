@@ -20,9 +20,9 @@ This is the version used on the resume now. The numbers were rechecked against `
 **Betting & Gaming App Scam Analysis Dashboard** | *Python, Power BI, DAX, Tableau*
 
 - Cleaned 10,000 complaint records in Python and built a 4-page Power BI report covering ₹8.68 billion in losses from 12 apps.
-- Wrote DAX measures (Total Loss, Avg Loss per Case, Recovery Rate) showing users aged 18-24 lost ₹3.18 billion and Android made up ~56% of cases; mapped losses and recovery by state and recommended focusing recovery work on Odisha, Assam and Andhra Pradesh.
+- DAX measures (Total Loss, Avg Loss/Case, Recovery Rate) showed 18-24s lost ₹3.18 billion and Android had ~56% of cases.
 - Added drill-through, slicers and bookmarks so users can open any single complaint and compare 5 reporting channels.
-- Rebuilt the financial-loss overview in Tableau Public, mapping the DAX measures to calculated fields; its KPIs match Power BI exactly. Live: https://public.tableau.com/app/profile/soham.asutkar/viz/BettingandGamingAppScamAnalysis-FinancialLossOverview/Financial-LossOverview
+- Rebuilt the loss overview in Tableau Public, mapping DAX measures to calculated fields; KPIs match Power BI exactly. Live: https://public.tableau.com/app/profile/soham.asutkar/viz/BettingandGamingAppScamAnalysis-FinancialLossOverview/Financial-LossOverview
 
 ## Interview talking points
 
