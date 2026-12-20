@@ -1,6 +1,8 @@
 # Scam & Fraud Analytics Dashboard
 
-**Portfolio project | Power BI | Financial-loss and case analysis**
+**Portfolio project | Power BI + Tableau | Financial-loss and case analysis**
+
+**Tableau Public (live):** [Financial-Loss Overview](https://public.tableau.com/app/profile/soham.asutkar/viz/BettingandGamingAppScamAnalysis-FinancialLossOverview/Financial-LossOverview). Page 1 rebuilt in Tableau. See [tableau/README.md](tableau/README.md).
 
 ## Overview
 
@@ -59,14 +61,26 @@ The detailed table on the overview screenshot shows total amount lost of ₹8,67
 
 ![Complaints and recovery outcomes](screenshots/Screenshot%202025-11-29%20003021.png)
 
+## Tableau Public rebuild
+
+Page 1 (the financial-loss overview) is rebuilt in Tableau Public from the same 10,000 rows: **[open the live dashboard](https://public.tableau.com/app/profile/soham.asutkar/viz/BettingandGamingAppScamAnalysis-FinancialLossOverview/Financial-LossOverview)**.
+
+[![Tableau Public dashboard](https://public.tableau.com/static/images/Be/BettingandGamingAppScamAnalysis-FinancialLossOverview/Financial-LossOverview/1.png)](https://public.tableau.com/app/profile/soham.asutkar/viz/BettingandGamingAppScamAnalysis-FinancialLossOverview/Financial-LossOverview)
+
+The KPIs match Power BI exactly (₹8.68B lost, ₹867.89K average per case, 10,000 cases, 12 apps). The DAX measures are mapped to Tableau calculated fields in [tableau/README.md](tableau/README.md).
+
 ## Files
 
 - [Power BI Desktop report file](dashboard/visuals%20completed%20power%20bi.pbix) — `visuals completed power bi.pbix`
 - `screenshots/` — exported screenshots of the four report views
+- `data/scam_facts.csv` — the report's 10,000-row table, extracted from the PBIX (synthetic data: `Is_Data_Synthetic = 1` on every row)
+- `scripts/extract_pbix_data.py` — pulls that table out of the PBIX with `pbixray` and checks it against the Power BI KPIs
+- `tableau/README.md` — the Tableau Public rebuild: [live link](https://public.tableau.com/app/profile/soham.asutkar/viz/BettingandGamingAppScamAnalysis-FinancialLossOverview/Financial-LossOverview), sheet mapping and DAX-to-Tableau measures
 
 ## Tools and techniques
 
 - Power BI
+- Tableau Public (page 1 rebuild)
 - KPI cards and interactive slicers
 - Bar/column charts, line/area trend chart, donut chart, map visual, and detailed data table
 - Drill-down investigation through filters for period, geography, app, platform, complaint source, and outcome
